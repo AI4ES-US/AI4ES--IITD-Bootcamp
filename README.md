@@ -1,5 +1,5 @@
 # AI4ES--IITD-Bootcamp
-Learning Material from AI4ES-IITD Bootcamp
+Github Repository for Bootcamp participants 
 Copyright © 2026 AI4ES℠. All Rights Reserved. 
 CONFIDENTIAL & PROPRIETARY EDUCATIONAL MATERIAL 
  
